@@ -1,0 +1,25 @@
+{
+  "common": {
+    "rd": {
+      "meaning": "Door open / reed switch",
+      "causes": [
+        "door_switch",
+        "door_not_closed"
+      ],
+      "sources": [
+        "brand/manuals"
+      ]
+    },
+    "H1": {
+      "meaning": "Sensor/defrost issue",
+      "causes": [
+        "defrost_thermistor",
+        "heater",
+        "control_board"
+      ],
+      "sources": [
+        "brand/manuals"
+      ]
+    }
+  }
+}

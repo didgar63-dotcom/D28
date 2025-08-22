@@ -1,0 +1,38 @@
+{
+  "symptoms": {
+    "leak": {
+      "causes": {
+        "leak_tray_full": 0.6,
+        "inlet_valve_leak": 0.4
+      },
+      "questions": [
+        {
+          "q": "زیر ماشین ظرفشویی آب جمع شده؟ (بله/خیر)",
+          "evidence": {
+            "leak_tray_full": {
+              "yes": 0.2,
+              "no": -0.1
+            }
+          }
+        }
+      ]
+    },
+    "not_draining": {
+      "causes": {
+        "drain_pump": 0.6,
+        "blockage": 0.4
+      },
+      "questions": [
+        {
+          "q": "صدای پمپ تخلیه میاد؟ (بله/خیر)",
+          "evidence": {
+            "drain_pump": {
+              "yes": 0.1,
+              "no": -0.2
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "brand_agnostic": {
+    "E10": {
+      "meaning": "Water supply issue",
+      "causes": [
+        "inlet_valve",
+        "low_pressure",
+        "clogged_inlet_filter"
+      ],
+      "sources": [
+        "generic/manuals"
+      ]
+    },
+    "E20": {
+      "meaning": "Drain problem",
+      "causes": [
+        "drain_pump",
+        "drain_hose_block",
+        "filter_clog"
+      ],
+      "sources": [
+        "generic/manuals"
+      ]
+    },
+    "UE": {
+      "meaning": "Unbalanced load",
+      "causes": [
+        "unbalanced",
+        "suspension"
+      ],
+      "sources": [
+        "generic/manuals"
+      ]
+    }
+  }
+}

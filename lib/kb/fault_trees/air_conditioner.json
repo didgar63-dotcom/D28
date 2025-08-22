@@ -1,0 +1,22 @@
+{
+  "symptoms": {
+    "not_cooling": {
+      "causes": {
+        "low_refrigerant": 0.4,
+        "compressor": 0.3,
+        "filter_clog": 0.3
+      },
+      "questions": [
+        {
+          "q": "فیلتر داخلی تمیز است؟ (بله/خیر)",
+          "evidence": {
+            "filter_clog": {
+              "yes": -0.2,
+              "no": 0.2
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "common": {
+    "C1": {
+      "meaning": "Brushroll jam",
+      "causes": [
+        "brush_jam",
+        "belt_broken"
+      ],
+      "sources": [
+        "generic/manuals"
+      ]
+    },
+    "E2": {
+      "meaning": "Overheat",
+      "causes": [
+        "filter_clog",
+        "airflow_block"
+      ],
+      "sources": [
+        "generic/manuals"
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "symptoms": {
+    "not_draining": {
+      "causes": {
+        "drain_pump": 0.5,
+        "filter_clog": 0.3,
+        "hose_block": 0.2
+      },
+      "questions": [
+        {
+          "q": "وقتی دستگاه روی تخلیه میره صدای پمپ میاد؟ (بله/خیر)",
+          "evidence": {
+            "drain_pump": {
+              "yes": 0.1,
+              "no": -0.2
+            }
+          }
+        },
+        {
+          "q": "فیلتر پمپ رو باز کردی؟ آب یا آشغال دیدی؟ (بله/خیر)",
+          "evidence": {
+            "filter_clog": {
+              "yes": -0.2,
+              "no": 0.2
+            }
+          }
+        }
+      ]
+    },
+    "not_spinning": {
+      "causes": {
+        "unbalanced": 0.4,
+        "motor": 0.3,
+        "belt": 0.3
+      },
+      "questions": [
+        {
+          "q": "با لباس کم هم همین مشکل هست؟ (بله/خیر)",
+          "evidence": {
+            "unbalanced": {
+              "yes": -0.1,
+              "no": 0.1
+            }
+          }
+        },
+        {
+          "q": "صدای زیاد یا بوی سوختگی می‌ده؟ (بله/خیر)",
+          "evidence": {
+            "motor": {
+              "yes": 0.2,
+              "no": -0.1
+            },
+            "belt": {
+              "yes": 0.1
+            }
+          }
+        }
+      ]
+    }
+  }
+}

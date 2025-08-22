@@ -1,0 +1,25 @@
+{
+  "bosch_like": {
+    "E24": {
+      "meaning": "Drain error",
+      "causes": [
+        "drain_pump",
+        "blockage",
+        "kinked_hose"
+      ],
+      "sources": [
+        "bosch/manual"
+      ]
+    },
+    "E15": {
+      "meaning": "Water leak detected",
+      "causes": [
+        "leak_tray_full",
+        "inlet_valve_leak"
+      ],
+      "sources": [
+        "bosch/manual"
+      ]
+    }
+  }
+}

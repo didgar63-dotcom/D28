@@ -1,0 +1,22 @@
+{
+  "symptoms": {
+    "warm_fridge": {
+      "causes": {
+        "evaporator_fan": 0.4,
+        "defrost_thermistor": 0.3,
+        "condenser_dirty": 0.3
+      },
+      "questions": [
+        {
+          "q": "آیا برفک روی اواپراتور می‌بینی؟ (بله/خیر)",
+          "evidence": {
+            "defrost_thermistor": {
+              "yes": 0.2,
+              "no": -0.1
+            }
+          }
+        }
+      ]
+    }
+  }
+}

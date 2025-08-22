@@ -1,0 +1,22 @@
+{
+  "symptoms": {
+    "weak_suction": {
+      "causes": {
+        "filter_clog": 0.6,
+        "air_leak": 0.2,
+        "brush_jam": 0.2
+      },
+      "questions": [
+        {
+          "q": "فیلترها را تازه شسته‌ای؟ (بله/خیر)",
+          "evidence": {
+            "filter_clog": {
+              "yes": -0.2,
+              "no": 0.2
+            }
+          }
+        }
+      ]
+    }
+  }
+}

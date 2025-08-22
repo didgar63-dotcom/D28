@@ -1,0 +1,17 @@
+{
+  "base": {
+    "washing_machine": 900000,
+    "dishwasher": 900000,
+    "refrigerator": 1200000,
+    "air_conditioner": 1500000,
+    "vacuum": 400000
+  },
+  "region_multiplier": {
+    "tehran": 1.15,
+    "karaj": 1.1,
+    "mashhad": 1.05,
+    "isfahan": 1.05,
+    "shiraz": 1.05,
+    "other": 1.0
+  }
+}

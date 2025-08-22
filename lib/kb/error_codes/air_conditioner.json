@@ -1,0 +1,24 @@
+{
+  "common": {
+    "E1": {
+      "meaning": "High pressure or sensor fault (varies)",
+      "causes": [
+        "high_pressure",
+        "outdoor_sensor",
+        "pcb"
+      ],
+      "sources": [
+        "brand/manuals"
+      ]
+    },
+    "F1": {
+      "meaning": "Indoor sensor fault",
+      "causes": [
+        "indoor_temp_sensor"
+      ],
+      "sources": [
+        "brand/manuals"
+      ]
+    }
+  }
+}
